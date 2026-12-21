@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/SMm17nu.png" width="50%">
 </p>
 
-<h1 align="center">GoAI: Deep Reinforcement Learning for Go</h1>
+GoAI: Deep Reinforcement Learning for Go
 
 ## **Overview**
 GoAI is an artificial intelligence project implementing **Deep Reinforcement Learning** for the game of **Go**, inspired by Google's **AlphaGo Zero**. The project utilizes **Monte Carlo Tree Search (MCTS)**, **Minimax**, and **Neural Networks (Policy & Value Networks)** to train an AI capable of self-learning and improving over time.
